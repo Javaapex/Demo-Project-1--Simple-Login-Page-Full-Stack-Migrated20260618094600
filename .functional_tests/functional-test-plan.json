@@ -1,0 +1,57 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_profile_plus_llm",
+    "llmEnhanced": true,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 3,
+    "uiRoutesDetected": 0,
+    "pagesAnalyzed": 1,
+    "message": "Generated from deep source analysis: 3 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmAddedTests": 10,
+    "llmMessage": "LLM supplied valid structured functional tests that were merged into stable templates."
+  },
+  "tests": [
+    {
+      "name": "POST /api/register returns success (UserController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/register",
+      "expectedStatus": 200,
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "name": "POST /api/login returns success (UserController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/login",
+      "expectedStatus": 200,
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "name": "DELETE /api/delete returns success (UserController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/delete",
+      "expectedStatus": 200,
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "name": "Spring Boot actuator health endpoint responds",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/actuator/health",
+      "expectedStatus": 200,
+      "source_file": "auto-configured",
+      "controller": "SpringBootActuator"
+    }
+  ]
+}
